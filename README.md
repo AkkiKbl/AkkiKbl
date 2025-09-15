@@ -5,7 +5,7 @@
 - Building full-stack apps with **React, Node.js, and MongoDB**  
   _(recent projects: Discord bot desktop app, OCR Image-to-Text tool)_  
 - Designing **seamless UIs** that blend code, usability, and design  
-- Exploring **cloud computing, AI in network security, and DevOps automation**  
+- Exploring **cloud computing and DevOps automation**  
 - Currently learning **AWS, advanced Android development, and real-time systems**  
 - Open to collaborating on **open-source projects** in cloud, networking, and JavaScript ecosystems  
 
