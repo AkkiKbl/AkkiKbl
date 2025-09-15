@@ -1,5 +1,17 @@
-#  About Me:
-I’m currently working on<br><br>    Building full-stack applications with React, Node.js, and MongoDB—recent projects include a Discord bot desktop app, and a React-based OCR Image to Text web tool.<br><br>Designing seamless UIs where graphic design meets code and usability.<br>🤝 I’m looking to collaborate on<br><br>    Open source projects—especially in cloud computing, networking, or full-stack JavaScript environments.<br><br>Application prototypes that connect design, frontend, and backend for an optimal user experience.<br>🤝 I’m looking for help with<br><br>    Cutting-edge research on AI in network/cloud security and advanced cloud infrastructure practices.<br><br>Scaling backend architectures using AWS and improving cloud native solutions.<br>🌱 I’m currently learning<br><br>    Cloud Computing (AWS Practitioner)<br><br>    Advanced Android development and real-time systems<br><br>    Deepening expertise in AI/ML, OpenFlow, and DevOps automation.<br><br>💬 Ask me about<br><br>    Full-stack JavaScript, React, Node.js, and the integration of design & development<br><br>    Cloud infrastructure with AWS<br><br>    UI/UX design for web and mobile platforms<br><br>    Career switches from design to development.<br><br>⚡ Fun fact<br><br>    Started as a graphic designer, now passionate about blending art, code, and cloud innovation.<br><br>Can code, design, and manage servers—sometimes all three in a single day!<br>
+# Hi, I'm Akshay 👋  
+
+🚀 **Full-Stack Developer | Designer-Turned-Developer**  
+
+- Building full-stack apps with **React, Node.js, and MongoDB**  
+  _(recent projects: Discord bot desktop app, OCR Image-to-Text tool)_  
+- Designing **seamless UIs** that blend code, usability, and design  
+- Exploring **cloud computing, AI in network security, and DevOps automation**  
+- Currently learning **AWS, advanced Android development, and real-time systems**  
+- Open to collaborating on **open-source projects** in cloud, networking, and JavaScript ecosystems  
+
+💬 Ask me about **full-stack JavaScript, AWS cloud, UI/UX design, or switching from design to dev**  
+
+⚡ **Fun fact:** I can **design, code, and manage servers—all in a single day!**  
 
 
 ## 🌐 Socials:
