@@ -11,7 +11,7 @@
 
 💬 Ask me about **full-stack JavaScript, AWS cloud, UI/UX design, or switching from design to dev**  
 
-⚡ **Fun fact:** I can **design, code, and manage servers—all in a single day!**  
+⚡ **Fun fact:** I can **design, code, and manage servers!**  
 
 
 ## 🌐 Socials:
